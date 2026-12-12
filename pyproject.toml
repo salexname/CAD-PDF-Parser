@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditproekt-pdf-parser"
+version = "0.9.14"
+description = "Deterministic offline parser for CAD/engineering PDFs (A4-A0), AutoCAD SHX /Annots, GOST 21.110 specs, DOCX, XLSX/XLS, and Markdown."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Aliaksei Samoshyn" },
+]
+keywords = [
+    "pdf", "parser", "cad", "autocad", "ocr", "rapidocr", "pp-ocrv5",
+    "gost", "engineering", "rag", "chunking", "cyrillic",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Manufacturing",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pypdfium2>=4.30.0",
+    "pypdf>=5.0.0",
+    "python-docx>=1.1.2",
+    "openpyxl>=3.1.5",
+    "xlrd>=2.0.1",
+]
+
+[project.optional-dependencies]
+ocr = [
+    "rapidocr>=2.0.0",
+    "onnxruntime>=1.17.0",
+    "pillow>=10.0.0",
+    "numpy>=1.26.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/salexname/AutoCAD-PDF-Parser"
+Repository = "https://github.com/salexname/AutoCAD-PDF-Parser"
+Issues = "https://github.com/salexname/AutoCAD-PDF-Parser/issues"
+
+[project.scripts]
+auditproekt-parser = "auditproekt_parser.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["auditproekt_parser*"]
