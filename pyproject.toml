@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "auditproekt-pdf-parser"
+name = "cad-pdf-parser"
 version = "0.9.14"
-description = "Deterministic offline parser for CAD/engineering PDFs (A4-A0), AutoCAD SHX /Annots, GOST 21.110 specs, DOCX, XLSX/XLS, and Markdown."
+description = "Deterministic offline Python parser for CAD/engineering PDFs (A4-A0), SHX /Annots, GOST 21.110 specs, DOCX, XLSX/XLS, and scanned documents with RapidOCR (PP-OCRv5 ONNX)."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
@@ -13,8 +13,8 @@ authors = [
     { name = "Aliaksei Samoshyn" },
 ]
 keywords = [
-    "pdf", "parser", "cad", "autocad", "ocr", "rapidocr", "pp-ocrv5",
-    "gost", "engineering", "rag", "chunking", "cyrillic",
+    "pdf", "pdf-parser", "cad", "autocad", "shx", "ocr", "rapidocr",
+    "pp-ocrv5", "onnx", "gost", "engineering", "rag", "chunking", "cyrillic",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -48,12 +48,12 @@ ocr = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/salexname/AutoCAD-PDF-Parser"
-Repository = "https://github.com/salexname/AutoCAD-PDF-Parser"
-Issues = "https://github.com/salexname/AutoCAD-PDF-Parser/issues"
+Homepage = "https://github.com/salexname/CAD-PDF-Parser"
+Repository = "https://github.com/salexname/CAD-PDF-Parser"
+Issues = "https://github.com/salexname/CAD-PDF-Parser/issues"
 
 [project.scripts]
-auditproekt-parser = "auditproekt_parser.__main__:main"
+cad-pdf-parser = "cad_pdf_parser.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["auditproekt_parser*"]
+include = ["cad_pdf_parser*"]
